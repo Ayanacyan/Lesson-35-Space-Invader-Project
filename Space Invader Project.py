@@ -20,7 +20,6 @@ pygame.init()
 
 screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
 
-# FIXED BACKGROUND
 background = pygame.image.load('night.jpg').convert()
 background = pygame.transform.scale(background, (SCREEN_WIDTH, SCREEN_HEIGHT))
 
@@ -28,7 +27,6 @@ pygame.display.set_caption("Space Invader")
 icon = pygame.transform.scale(pygame.image.load('ufo.jpg'), (32, 32))
 pygame.display.set_icon(icon)
 
-# PLAYER (smaller)
 playerImg = pygame.transform.scale(
     pygame.image.load('spaceship.jpg'),
     (64, 64)
@@ -37,7 +35,6 @@ playerX = PLAYER_START_X
 playerY = PLAYER_START_Y
 playerX_change = 0
 
-# ENEMIES (smaller)
 enemyImg = []
 enemyX = []
 enemyY = []
@@ -57,7 +54,7 @@ for _i in range(num_of_enemies):
     enemyX_change.append(ENEMY_SPEED_X)
     enemyY_change.append(ENEMY_SPEED_Y)
 
-# BULLET (smaller)
+
 bulletImg = pygame.transform.scale(
     pygame.image.load('bullet.jpg'),
     (20, 20)
